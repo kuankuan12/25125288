@@ -1,0 +1,7 @@
+Metric,Value
+Test Loss,3.1326
+Perplexity,22.93
+Top-1 Accuracy,0.1824
+Top-3 Accuracy,0.3210
+Top-5 Accuracy,0.4283
+Total Parameters,"818,816"
